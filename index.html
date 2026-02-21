@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'Mens</title>
+    <link rel="icon"
+        href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ctext x='50%25' y='65' font-family='sans-serif' font-weight='bold' font-size='30' fill='white' text-anchor='middle'%3EO'MENS%3C/text%3E%3Cpath d='M 15 85 A 40 40 0 0 0 105 85' fill='none' stroke='%23ffb703' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M 35 85 A 25 25 0 0 0 85 85' fill='none' stroke='%23ffb703' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+    <meta name="description"
+        content="Découvrez O'Mens, votre restaurant futuriste à Orsay ! Savourez nos incontournables Smash Burgers, Sandwichs Pain Maison, Bowls et bien plus.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Righteous pour des titres larges, audacieux et légèrement ronds/futuristes -->
+    <!-- Outfit pour un texte moderne, propre et arrondi -->
+    <!-- El Messiri pour la touche arabesque/élégante si besoin -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Righteous&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Background dynamique léger -->
+    <div class="background-glow"></div>
+
+    <header class="navbar fade-in">
+        <a href="#accueil" class="brand-logo">
+            <span class="logo-text">O'MENS</span>
+            <svg viewBox="0 0 100 40" class="logo-arcs">
+                <path d="M 5 5 A 45 45 0 0 0 95 5" fill="none" stroke="var(--primary-color)" stroke-width="6"
+                    stroke-linecap="round" />
+                <path d="M 25 5 A 25 25 0 0 0 75 5" fill="none" stroke="var(--primary-color)" stroke-width="6"
+                    stroke-linecap="round" />
+            </svg>
+        </a>
+        <nav class="nav-links">
+            <a href="#accueil">Accueil</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="btn btn-primary nav-cta btn-commander">Commander</button>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero slide-up">
+            <div class="hero-content">
+                <h1 class="hero-title">L'Expérience<br><span class="highlight">O'MENS</span></h1>
+                <p class="hero-subtitle">Le meilleur du Smash Burger, Sandwichs et Bowls sur Orsay. Plongez dans un
+                    univers de saveurs, moderne et savoureux.</p>
+                <div class="hero-ratings">
+                    <a href="https://www.google.com/search?q=omens+orsay" target="_blank" rel="noopener noreferrer"
+                        class="rating-badge glass">
+                        <span class="rating-score">4.8 <span class="stars">★★★★★</span></span>
+                        <span class="rating-platform">Google Avis</span>
+                    </a>
+                    <a href="https://www.ubereats.com/fr/store/omens/9W5_eI1AVJCGS7C9sK9GXQ?srsltid=AfmBOoox-l2p9ocY_TlrVumBraflMSXJSzRezc-b_ExU5mQw_ZsTyEWR"
+                        target="_blank" rel="noopener noreferrer" class="rating-badge glass">
+                        <span class="rating-score">4.8 <span class="stars">★★★★★</span></span>
+                        <span class="rating-platform">Uber Eats</span>
+                    </a>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Découvrir le Menu</a>
+                    <button class="btn btn-outline btn-commander">Commander</button>
+                </div>
+            </div>
+            <!-- Emplacement pour une image ou composition 3D/holographique du resto -->
+            <div class="hero-visual">
+                <div class="glow-ring"></div>
+            </div>
+        </section>
+
+        <!-- Container principal pour le Menu -->
+        <section id="menu" class="menu-section section-padding fade-in">
+            <h2 class="section-title">Notre Carte</h2>
+            <p class="section-desc">Fait maison, produits frais et recettes uniques.</p>
+
+            <div class="menu-categories">
+                <button class="cat-btn active" data-target="burger">Smash Burgers</button>
+                <button class="cat-btn" data-target="sandwich">Sandwichs Pain Maison</button>
+                <button class="cat-btn" data-target="bowls">Bowls</button>
+                <button class="cat-btn" data-target="kids">Petite Faim & Kids</button>
+                <button class="cat-btn" data-target="extras">Extras & Desserts</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Les items du menu seront injectés ici par le JavaScript -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact" class="footer section-padding fade-in">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#accueil" class="brand-logo footer-logo">
+                    <span class="logo-text">O'MENS</span>
+                    <svg viewBox="0 0 100 40" class="logo-arcs">
+                        <path d="M 5 5 A 45 45 0 0 0 95 5" fill="none" stroke="var(--primary-color)" stroke-width="6"
+                            stroke-linecap="round" />
+                        <path d="M 25 5 A 25 25 0 0 0 75 5" fill="none" stroke="var(--primary-color)" stroke-width="6"
+                            stroke-linecap="round" />
+                    </svg>
+                </a>
+                <p>Restaurant premium à Orsay.<br>Qualité, générosité, modernité.</p>
+            </div>
+            <div class="footer-info">
+                <h4>Nous Contacter</h4>
+                <p><i class="fas fa-map-marker-alt" style="color:var(--primary-color); margin-right:8px;"></i> Orsay,
+                    91400 France</p>
+                <p><i class="fas fa-phone-alt" style="color:var(--primary-color); margin-right:8px;"></i> 01 60 11 34 36
+                </p>
+                <div class="footer-hours" style="margin-top: 20px;">
+                    <h4 style="margin-bottom: 10px; font-size: 1.2rem;">Horaires</h4>
+                    <ul style="list-style: none; padding: 0; color: var(--text-muted); font-size: 0.95rem;">
+                        <li style="display: flex; justify-content: space-between; margin-bottom: 8px;"><span>Lun -
+                                Jeu</span> <span>11:30 – 22:00</span></li>
+                        <li style="display: flex; justify-content: space-between;"><span>Ven - Dim</span> <span>18:00 –
+                                23:00</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-map">
+                <!-- Carte OpenStreetMap centrée sur Orsay -->
+                <iframe width="100%" height="200" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=2.1700%2C48.6900%2C2.1950%2C48.7100&amp;layer=mapnik&amp;marker=48.6990%2C2.1850"
+                    class="map-iframe"></iframe>
+            </div>
+            <div class="footer-socials">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/omens_orsay/" target="_blank" rel="noopener noreferrer"
+                        class="social-btn" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@omensorsay?lang=fr" target="_blank" rel="noopener noreferrer"
+                        class="social-btn" aria-label="TikTok">
+                        <svg viewBox="0 0 448 512" width="18" height="18" fill="currentColor">
+                            <path
+                                d="M448 209.9a210.1 210.1 0 0 1 -122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3V278.2a74.6 74.6 0 1 0 52.2 71.2V0l88 0a121.2 121.2 0 0 0 1.9 22.2h0A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 O'Mens Restaurant. Fait avec passion.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Commander -->
+    <div id="delivery-modal" class="modal-overlay">
+        <div class="modal-content glass">
+            <button class="modal-close">&times;</button>
+            <h3 class="modal-title">Choisissez votre plateforme</h3>
+            <p class="modal-desc">Faites-vous livrer nos délices directement chez vous.</p>
+            <div class="modal-buttons">
+                <a href="https://www.ubereats.com/fr/store/omens/9W5_eI1AVJCGS7C9sK9GXQ?srsltid=AfmBOoox-l2p9ocY_TlrVumBraflMSXJSzRezc-b_ExU5mQw_ZsTyEWR"
+                    target="_blank" rel="noopener noreferrer" class="btn btn-delivery uber-btn">
+                    UberEats
+                </a>
+                <a href="https://deliveroo.fr/fr/menu/paris/villejust/omens-22-rue-des-paquerettes" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-delivery deliveroo-btn">
+                    Deliveroo
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
